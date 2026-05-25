@@ -14,7 +14,7 @@ A paid media performance analytics system for a fictional Canadian digital bank 
 
 ## Live app
 
-[Launch the Campaign Analytics Dashboard](your-streamlit-link-here)
+[Launch the Campaign Analytics Dashboard](https://fintech-campaign-analytics-2026.streamlit.app/)
 
 ---
 
